@@ -1,0 +1,115 @@
+/* Couleurs principales */
+.bg-dark-purple {
+    background-color: var(--color-dark);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.bg-primary {
+    background-color: var(--color-primary) !important;
+}
+
+.text-primary {
+    color: var(--color-primary) !important;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: #6c2bd9;
+    border-color: #6c2bd9;
+}
+
+.btn-outline-primary {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-light);
+}
+
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid #2d2d2d;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary);
+}
+
+.card-header {
+    background-color: #2d2d2d;
+    border-bottom: 1px solid var(--color-primary);
+}
+
+.form-control, .form-select {
+    background-color: #2d2d2d;
+    border: 1px solid #3d3d3d;
+    color: var(--color-light);
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #2d2d2d;
+    border-color: var(--color-primary);
+    color: var(--color-light);
+    box-shadow: 0 0 0 0.25rem rgba(124, 58, 237, 0.25);
+}
+
+.table {
+    color: var(--color-light);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(124, 58, 237, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-link.active {
+    color: var(--color-primary) !important;
+    font-weight: 500;
+}
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+.footer {
+    background-color: var(--color-dark);
+    border-top: 2px solid var(--color-primary);
+    padding: 1rem 0;
+    margin-top: auto;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
